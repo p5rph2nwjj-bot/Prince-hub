@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Stream Portal</title>
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #0f0f0f;
+    color: white;
+}
+
+header {
+    padding: 20px;
+    font-size: 24px;
+    font-weight: bold;
+    text-align: center;
+    background: #111;
+    border-bottom: 1px solid #222;
+}
+
+.video-container {
+    display: flex;
+    justify-content: center;
+    margin: 30px 10px;
+}
+
+video {
+    width: 100%;
+    max-width: 900px;
+    border-radius: 12px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.8);
+}
+
+.content {
+    max-width: 900px;
+    margin: auto;
+    padding: 20px;
+}
+
+button {
+    background: #ff3366;
+    border: none;
+    padding: 12px 20px;
+    color: white;
+    font-size: 16px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #ff0055;
+}
+</style>
+</head>
+<body>
+
+<header>
+AI Stream
+</header>
+
+<div class="video-container">
+    <video controls>
+        <source src="your-video.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+    </video>
+</div>
+
+<div class="content">
+    <h2>Featured Stream</h2>
+    <p>This is your custom streaming page. No login. No payment required.</p>
+    <button onclick="alert('Start Watching!')">Watch Now</button>
+</div>
+
+</body>
+</html>
